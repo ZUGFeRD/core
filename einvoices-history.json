@@ -34,10 +34,21 @@
         "year": 2018
       },
       "end_date": {
-        "year": 2026
+        "year": 2030
       },
       "text": {
         "headline": "Structured"
+      }
+    },
+    {
+      "start_date": {
+        "year": 2030
+      },
+      "end_date": {
+        "year": 2040
+      },
+      "text": {
+        "headline": "Transmission"
       }
     }
   ],
